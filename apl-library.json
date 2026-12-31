@@ -1,0 +1,20 @@
+{
+  "name": "kombu_pyamqp_threadsafe",
+  "package": "kombu-pyamqp-threadsafe",
+  "version": "1.0.0",
+  "title": "مكتبة kombu_pyamqp_threadsafe للغة APL",
+  "description": "مكتبة kombu_pyamqp_threadsafe للغة APL. كلمات عربية للغة APL تلف حزمة kombu_pyamqp_threadsafe.",
+  "entry": "kombu_pyamqp_threadsafe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kombu-pyamqp-threadsafe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kombu_pyamqp_threadsafe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kombu_pyamqp_threadsafe"
+}
